@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form">
+
+        <h1>Student info Form</h1>
+
+        <div class="content">
+            <p>Full Name :</p>
+            <input type="text" id="fname" required>
+            <p>Age :</p>
+            <input type="number" id="age" required>
+            <p>Email :</p>
+            <input type="email" id="e-mail">
+            <p>Phone :</p>
+            <input type="number" id="phone">
+
+            <p>
+            <fieldset id="radio">
+                <legend>Gender</legend>
+                <p><input type="radio" name="gender" id="male">Male</p>
+                <input type="radio" name="gender" id="female">Female
+            </fieldset>
+            </p>
+
+            <p>
+            <fieldset id="checkbox">
+                <legend>Subject</legend>
+                <p><input type="checkbox" name="subject" id="maths">Maths</p>
+                <p><input type="checkbox" name="subject" id="science">Science</p>
+                <input type="checkbox" name="subject" id="english">English
+            </fieldset>
+            </p>
+
+            <input type="submit" class="button" id="submit" value="Submit" onclick="displayData(event)">
+            <input type="reset" class="button" value="Clear Entries" onclick="clearfile()">
+
+        </div>
+        <div id="output"></div>
+        <h5>Weekend Task - JS Basics</h5>
+
+
+    </div>
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
